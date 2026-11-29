@@ -1,0 +1,21 @@
+{
+  "extends": "@tsconfig/recommended/tsconfig.json",
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "commonjs",           // Đồng bộ với moduleResolution
+    "baseUrl": "./src",           // Đặt gốc là thư mục src
+    "paths": {
+      "*": ["*"]                  
+    },
+    "strict": true,
+    "noImplicitAny": false,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "jsx": "react-jsx",     // Thêm để hỗ trợ JSX
+    "skipLibCheck": true          // Bỏ qua kiểm tra file .d.ts trong node_modules
+  },
+  "include": ["src/**/*"],        
+   "$schema": "https://json.schemastore.org/tsconfig"
+}
